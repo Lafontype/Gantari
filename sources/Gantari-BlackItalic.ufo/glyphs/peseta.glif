@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="peseta" format="2">
+	<unicode hex="20A7"/>
+	<advance width="652"/>
+	<outline>
+		<contour>
+			<point x="635" y="478" type="curve"/>
+			<point x="635" y="593"/>
+			<point x="554" y="668"/>
+			<point x="394" y="668" type="curve"/>
+			<point x="131" y="668" type="line"/>
+			<point x="14" y="0" type="line"/>
+			<point x="204" y="0" type="line"/>
+			<point x="241" y="214" type="line"/>
+			<point x="339" y="214" type="line"/>
+			<point x="530" y="214"/>
+			<point x="635" y="305"/>
+		</contour>
+		<contour>
+			<point x="440" y="457" type="curve"/>
+			<point x="440" y="387"/>
+			<point x="404" y="342"/>
+			<point x="326" y="342" type="curve"/>
+			<point x="264" y="342" type="line"/>
+			<point x="299" y="540" type="line"/>
+			<point x="349" y="540" type="line"/>
+			<point x="416" y="540"/>
+			<point x="440" y="510"/>
+		</contour>
+		<contour>
+			<point x="34" y="399" type="line"/>
+			<point x="674" y="399" type="line"/>
+			<point x="689" y="483" type="line"/>
+			<point x="49" y="483" type="line"/>
+		</contour>
+	</outline>
+</glyph>

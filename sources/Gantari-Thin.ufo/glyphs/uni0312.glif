@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="uni0312" format="2">
+	<unicode hex="0312"/>
+	<outline>
+		<contour>
+			<point x="21" y="689" type="line"/>
+			<point x="-4" y="669"/>
+			<point x="-12" y="643"/>
+			<point x="-12" y="602" type="curve" smooth="yes"/>
+			<point x="-12" y="554" type="line"/>
+			<point x="12" y="554" type="line"/>
+			<point x="12" y="602" type="line" smooth="yes"/>
+			<point x="12" y="639"/>
+			<point x="19" y="658"/>
+			<point x="36" y="683" type="curve"/>
+		</contour>
+	</outline>
+	<anchor name="_top" x="0" y="480"/>
+</glyph>

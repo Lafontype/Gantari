@@ -1,14 +1,20 @@
 # Gantari
-Gantari is a sans serif font with a geometric touch, designed by Anugrah Pasau from Lafontype.
 
-Gantari is not purely geometric, proportions have been designed so that all characters can look harmonious. The font was originally designed for large sizes, but it also reads well at small sizes.
+**Gantari** is a modern sans-serif typeface with a geometric touch, designed by Anugrah Pasau from Lafontype. Rather than being strictly geometric, its proportions are optically balanced so every character feels harmonious—equally effective for bold display headlines and comfortable to read at small body sizes.
+
+Available as a Variable Font alongside 18 static styles (Thin through Black, in Upright and optically corrected Italic), Gantari v2.000 includes 451 glyphs with extended Latin language support and OpenType typographic features including ligatures, fractions, superscripts, subscripts, and localized forms.
 
 
 ![Lafontype - Gantari 1](https://user-images.githubusercontent.com/97496747/171081383-179b11cb-b036-4f36-ae21-347a4e3b4f17.png)
-![Lafontype - Gantari 2](https://user-images.githubusercontent.com/97496747/171306000-c92e602e-6d9c-4b55-aa8f-80c4cffd7068.png)
-![Lafontype - Gantari 3](https://user-images.githubusercontent.com/97496747/171081401-d5513c72-b0c1-4e80-9049-b71f3ffdcd1e.png)
-![Lafontype - Gantari 4](https://user-images.githubusercontent.com/97496747/171305849-77ba76f1-fe73-405a-8abe-50b03d3fccc8.png)
 
+
+## What's New in v2.000
+- **Expanded Character Set:** Increased from 373 to **451 glyphs** (Lafontype Latin 451), adding extended Latin letters, currency/technical symbols, ligatures (`ff`, `ffi`, `ffl`, `fj`), and full small-figure sets.
+- **New OpenType Features:** Added `numr`, `dnom`, `subs`, and `sinf` (alongside existing `aalt`, `case`, `ccmp`, `frac`, `liga`, `locl`, `ordn`, `sups`, `kern`, and `mark`).
+- **Hinting, Tables & Webfonts:** Added CFF autohinting for static OTFs, `STAT` tables on all static binaries, `MVAR` tables on variable fonts, and variable WOFF2 webfonts.
+- **Bug Fixes & QA:** Fixed Upright vs. Italic advance width mismatches on 7 glyphs, cleaned up redundant/control glyphs, updated vendor ID (`LAFT`) and metrics, and passed FontBakery (`check-universal`) with 0 fails/errors.
+
+See [CHANGELOG.md](CHANGELOG.md) for full release notes.
 
 ## License
-This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at http://scripts.sil.org/OFL
+This Font Software is licensed under the SIL Open Font License, Version 1.1. See [OFL.txt](OFL.txt) for the full license text, or visit https://openfontlicense.org/.

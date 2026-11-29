@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="100" maximum="900" default="400">
+      <map input="100" output="32"/>
+      <map input="200" output="45"/>
+      <map input="300" output="59"/>
+      <map input="400" output="86"/>
+      <map input="500" output="100"/>
+      <map input="600" output="122"/>
+      <map input="700" output="146"/>
+      <map input="800" output="171"/>
+      <map input="900" output="190"/>
+      <labels>
+        <label uservalue="100" name="Thin"/>
+        <label uservalue="200" name="ExtraLight"/>
+        <label uservalue="300" name="Light"/>
+        <label uservalue="400" name="Regular" elidable="true" linkeduservalue="700"/>
+        <label uservalue="500" name="Medium"/>
+        <label uservalue="600" name="SemiBold"/>
+        <label uservalue="700" name="Bold"/>
+        <label uservalue="800" name="ExtraBold"/>
+        <label uservalue="900" name="Black"/>
+      </labels>
+    </axis>
+  </axes>
+  <sources>
+    <source filename="Gantari-Thin.ufo" familyname="Gantari" stylename="Thin">
+      <location>
+        <dimension name="Weight" xvalue="32"/>
+      </location>
+    </source>
+    <source filename="Gantari-Regular.ufo" familyname="Gantari" stylename="Regular">
+      <lib copy="1"/>
+      <groups copy="1"/>
+      <features copy="1"/>
+      <info copy="1"/>
+      <location>
+        <dimension name="Weight" xvalue="86"/>
+      </location>
+    </source>
+    <source filename="Gantari-Black.ufo" familyname="Gantari" stylename="Black">
+      <location>
+        <dimension name="Weight" xvalue="190"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="Gantari Thin" familyname="Gantari" stylename="Thin" filename="instances/Gantari-Thin.ufo" postscriptfontname="Gantari-Thin" stylemapfamilyname="Gantari Thin" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="32"/>
+      </location>
+    </instance>
+    <instance name="Gantari ExtraLight" familyname="Gantari" stylename="ExtraLight" filename="instances/Gantari-ExtraLight.ufo" postscriptfontname="Gantari-ExtraLight" stylemapfamilyname="Gantari ExtraLight" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="45"/>
+      </location>
+    </instance>
+    <instance name="Gantari Light" familyname="Gantari" stylename="Light" filename="instances/Gantari-Light.ufo" postscriptfontname="Gantari-Light" stylemapfamilyname="Gantari Light" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="59"/>
+      </location>
+    </instance>
+    <instance name="Gantari Regular" familyname="Gantari" stylename="Regular" filename="instances/Gantari-Regular.ufo" postscriptfontname="Gantari-Regular" stylemapfamilyname="Gantari" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="86"/>
+      </location>
+    </instance>
+    <instance name="Gantari Medium" familyname="Gantari" stylename="Medium" filename="instances/Gantari-Medium.ufo" postscriptfontname="Gantari-Medium" stylemapfamilyname="Gantari Medium" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </instance>
+    <instance name="Gantari SemiBold" familyname="Gantari" stylename="SemiBold" filename="instances/Gantari-SemiBold.ufo" postscriptfontname="Gantari-SemiBold" stylemapfamilyname="Gantari SemiBold" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="122"/>
+      </location>
+    </instance>
+    <instance name="Gantari Bold" familyname="Gantari" stylename="Bold" filename="instances/Gantari-Bold.ufo" postscriptfontname="Gantari-Bold" stylemapfamilyname="Gantari" stylemapstylename="bold">
+      <location>
+        <dimension name="Weight" xvalue="146"/>
+      </location>
+    </instance>
+    <instance name="Gantari ExtraBold" familyname="Gantari" stylename="ExtraBold" filename="instances/Gantari-ExtraBold.ufo" postscriptfontname="Gantari-ExtraBold" stylemapfamilyname="Gantari ExtraBold" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="171"/>
+      </location>
+    </instance>
+    <instance name="Gantari Black" familyname="Gantari" stylename="Black" filename="instances/Gantari-Black.ufo" postscriptfontname="Gantari-Black" stylemapfamilyname="Gantari Black" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="190"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

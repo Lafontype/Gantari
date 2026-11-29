@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="six.dnom" format="2">
+	<advance width="394"/>
+	<outline>
+		<contour>
+			<point x="165" y="-6" type="curve"/>
+			<point x="278" y="-6"/>
+			<point x="351" y="63"/>
+			<point x="351" y="149" type="curve"/>
+			<point x="351" y="215"/>
+			<point x="302" y="256"/>
+			<point x="221" y="256" type="curve"/>
+			<point x="189" y="256"/>
+			<point x="165" y="246"/>
+			<point x="148" y="227" type="curve"/>
+			<point x="161" y="283"/>
+			<point x="204" y="298"/>
+			<point x="239" y="298" type="curve"/>
+			<point x="263" y="298"/>
+			<point x="293" y="290"/>
+			<point x="324" y="266" type="curve"/>
+			<point x="373" y="338" type="line"/>
+			<point x="346" y="376"/>
+			<point x="294" y="400"/>
+			<point x="242" y="400" type="curve"/>
+			<point x="95" y="400"/>
+			<point x="10" y="271"/>
+			<point x="10" y="139" type="curve"/>
+			<point x="10" y="46"/>
+			<point x="74" y="-6"/>
+		</contour>
+		<contour>
+			<point x="177" y="94" type="curve"/>
+			<point x="150" y="94"/>
+			<point x="136" y="109"/>
+			<point x="136" y="131" type="curve"/>
+			<point x="140" y="153"/>
+			<point x="158" y="168"/>
+			<point x="185" y="168" type="curve"/>
+			<point x="208" y="168"/>
+			<point x="225" y="156"/>
+			<point x="225" y="139" type="curve"/>
+			<point x="225" y="112"/>
+			<point x="207" y="94"/>
+		</contour>
+	</outline>
+</glyph>

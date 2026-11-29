@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Aacute" format="2">
+	<unicode hex="00C1"/>
+	<advance width="699"/>
+	<outline>
+		<contour>
+			<point x="670" y="0" type="line"/>
+			<point x="396" y="668" type="line"/>
+			<point x="302" y="668" type="line"/>
+			<point x="28" y="0" type="line"/>
+			<point x="121" y="0" type="line"/>
+			<point x="178" y="146" type="line"/>
+			<point x="519" y="146" type="line"/>
+			<point x="577" y="0" type="line"/>
+		</contour>
+		<contour>
+			<point x="491" y="218" type="line"/>
+			<point x="207" y="218" type="line"/>
+			<point x="349" y="577" type="line"/>
+		</contour>
+		<contour>
+			<point x="378" y="739" type="line"/>
+			<point x="478" y="888" type="line"/>
+			<point x="395" y="888" type="line"/>
+			<point x="321" y="739" type="line"/>
+		</contour>
+	</outline>
+</glyph>

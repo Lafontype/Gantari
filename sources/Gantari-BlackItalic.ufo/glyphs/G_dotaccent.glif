@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Gdotaccent" format="2">
+	<unicode hex="0120"/>
+	<advance width="730"/>
+	<outline>
+		<contour>
+			<point x="358" y="-10" type="curve"/>
+			<point x="504" y="-10"/>
+			<point x="606" y="43"/>
+			<point x="671" y="110" type="curve"/>
+			<point x="721" y="396" type="line"/>
+			<point x="407" y="396" type="line"/>
+			<point x="382" y="254" type="line"/>
+			<point x="506" y="254" type="line"/>
+			<point x="495" y="189" type="line"/>
+			<point x="466" y="169"/>
+			<point x="430" y="154"/>
+			<point x="382" y="154" type="curve" smooth="yes"/>
+			<point x="293" y="154"/>
+			<point x="233" y="205"/>
+			<point x="233" y="294" type="curve" smooth="yes"/>
+			<point x="233" y="429"/>
+			<point x="319" y="514"/>
+			<point x="430" y="514" type="curve"/>
+			<point x="486" y="514"/>
+			<point x="556" y="500"/>
+			<point x="618" y="465" type="curve"/>
+			<point x="705" y="594" type="line"/>
+			<point x="636" y="650"/>
+			<point x="530" y="678"/>
+			<point x="454" y="678" type="curve" smooth="yes"/>
+			<point x="208" y="678"/>
+			<point x="41" y="525"/>
+			<point x="41" y="288" type="curve" smooth="yes"/>
+			<point x="41" y="116"/>
+			<point x="172" y="-10"/>
+		</contour>
+		<contour>
+			<point x="457" y="728" type="curve" smooth="yes"/>
+			<point x="514" y="728"/>
+			<point x="552" y="764"/>
+			<point x="552" y="818" type="curve" smooth="yes"/>
+			<point x="552" y="857"/>
+			<point x="526" y="886"/>
+			<point x="479" y="886" type="curve" smooth="yes"/>
+			<point x="422" y="886"/>
+			<point x="384" y="850"/>
+			<point x="384" y="796" type="curve" smooth="yes"/>
+			<point x="384" y="757"/>
+			<point x="411" y="728"/>
+		</contour>
+	</outline>
+</glyph>

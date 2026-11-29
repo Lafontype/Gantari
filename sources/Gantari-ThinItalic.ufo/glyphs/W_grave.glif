@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Wgrave" format="2">
+	<unicode hex="1E80"/>
+	<advance width="996"/>
+	<outline>
+		<contour>
+			<point x="691" y="0" type="line"/>
+			<point x="1029" y="668" type="line"/>
+			<point x="994" y="668" type="line"/>
+			<point x="680" y="37" type="line"/>
+			<point x="588" y="668" type="line"/>
+			<point x="556" y="668" type="line"/>
+			<point x="242" y="37" type="line"/>
+			<point x="150" y="668" type="line"/>
+			<point x="117" y="668" type="line"/>
+			<point x="221" y="0" type="line"/>
+			<point x="253" y="0" type="line"/>
+			<point x="567" y="631" type="line"/>
+			<point x="659" y="0" type="line"/>
+		</contour>
+		<contour>
+			<point x="597" y="746" type="line"/>
+			<point x="541" y="888" type="line"/>
+			<point x="507" y="888" type="line"/>
+			<point x="575" y="746" type="line"/>
+		</contour>
+	</outline>
+</glyph>

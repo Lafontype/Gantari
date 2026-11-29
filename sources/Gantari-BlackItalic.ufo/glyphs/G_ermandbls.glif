@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Germandbls" format="2">
+	<unicode hex="1E9E"/>
+	<advance width="686"/>
+	<outline>
+		<contour>
+			<point x="360" y="-10" type="curve"/>
+			<point x="542" y="-10"/>
+			<point x="660" y="88"/>
+			<point x="660" y="236" type="curve"/>
+			<point x="660" y="326"/>
+			<point x="619" y="372"/>
+			<point x="534" y="392" type="curve"/>
+			<point x="668" y="526" type="line"/>
+			<point x="695" y="550"/>
+			<point x="698" y="568"/>
+			<point x="698" y="594" type="curve"/>
+			<point x="698" y="646"/>
+			<point x="643" y="668"/>
+			<point x="507" y="668" type="curve"/>
+			<point x="131" y="668" type="line"/>
+			<point x="14" y="0" type="line"/>
+			<point x="204" y="0" type="line"/>
+			<point x="294" y="514" type="line"/>
+			<point x="460" y="514" type="line"/>
+			<point x="476" y="514"/>
+			<point x="482" y="510"/>
+			<point x="465" y="494" type="curve"/>
+			<point x="343" y="382" type="line"/>
+			<point x="326" y="284" type="line"/>
+			<point x="396" y="284" type="line"/>
+			<point x="447" y="284"/>
+			<point x="471" y="264"/>
+			<point x="471" y="223" type="curve"/>
+			<point x="471" y="174"/>
+			<point x="427" y="140"/>
+			<point x="366" y="140" type="curve"/>
+			<point x="336" y="140"/>
+			<point x="317" y="142"/>
+			<point x="299" y="146" type="curve"/>
+			<point x="274" y="0" type="line"/>
+			<point x="300" y="-7"/>
+			<point x="324" y="-10"/>
+		</contour>
+	</outline>
+</glyph>
