@@ -5,7 +5,7 @@
 Available as a Variable Font alongside 18 static styles (Thin through Black, in Upright and optically corrected Italic), Gantari v2.000 includes 451 glyphs with extended Latin language support and OpenType typographic features including ligatures, fractions, superscripts, subscripts, and localized forms.
 
 
-![Lafontype - Gantari 1](https://user-images.githubusercontent.com/97496747/171081383-179b11cb-b036-4f36-ae21-347a4e3b4f17.png)
+![Gantari](documentation/Lafontype%20-%20Gantari%201.png)
 
 
 ## What's New in v2.000
