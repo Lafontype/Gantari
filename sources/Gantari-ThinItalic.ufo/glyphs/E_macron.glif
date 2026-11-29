@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Emacron" format="2">
+	<unicode hex="0112"/>
+	<advance width="586"/>
+	<outline>
+		<contour>
+			<point x="482" y="0" type="line"/>
+			<point x="487" y="30" type="line"/>
+			<point x="91" y="30" type="line"/>
+			<point x="144" y="329" type="line"/>
+			<point x="510" y="329" type="line"/>
+			<point x="515" y="359" type="line"/>
+			<point x="149" y="359" type="line"/>
+			<point x="198" y="638" type="line"/>
+			<point x="594" y="638" type="line"/>
+			<point x="599" y="668" type="line"/>
+			<point x="171" y="668" type="line"/>
+			<point x="54" y="0" type="line"/>
+		</contour>
+		<contour>
+			<point x="522" y="803" type="line"/>
+			<point x="527" y="831" type="line"/>
+			<point x="299" y="831" type="line"/>
+			<point x="294" y="803" type="line"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Yacute" format="2">
+	<unicode hex="00DD"/>
+	<advance width="679"/>
+	<outline>
+		<contour>
+			<point x="382" y="0" type="line"/>
+			<point x="382" y="260" type="line"/>
+			<point x="650" y="668" type="line"/>
+			<point x="549" y="668" type="line"/>
+			<point x="339" y="339" type="line"/>
+			<point x="129" y="668" type="line"/>
+			<point x="28" y="668" type="line"/>
+			<point x="296" y="260" type="line"/>
+			<point x="296" y="0" type="line"/>
+		</contour>
+		<contour>
+			<point x="368" y="739" type="line"/>
+			<point x="468" y="888" type="line"/>
+			<point x="385" y="888" type="line"/>
+			<point x="311" y="739" type="line"/>
+		</contour>
+	</outline>
+</glyph>

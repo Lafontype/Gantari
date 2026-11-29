@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="acutecomb" format="2">
+	<unicode hex="0301"/>
+	<outline>
+		<contour>
+			<point x="12" y="554" type="line"/>
+			<point x="105" y="696" type="line"/>
+			<point x="69" y="696" type="line"/>
+			<point x="-12" y="554" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="_top" x="0" y="480"/>
+</glyph>

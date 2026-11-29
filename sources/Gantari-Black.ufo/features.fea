@@ -1,0 +1,118 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+languagesystem latn AZE;
+languagesystem latn CAT;
+languagesystem latn CRT;
+languagesystem latn KAZ;
+languagesystem latn MOL;
+languagesystem latn ROM;
+languagesystem latn TAT;
+languagesystem latn TRK;
+
+@figures = [zero one two three four five six seven eight nine];
+@figures_numr = [zero.numr one.numr two.numr three.numr four.numr five.numr six.numr seven.numr eight.numr nine.numr];
+@figures_dnom = [zero.dnom one.dnom two.dnom three.dnom four.dnom five.dnom six.dnom seven.dnom eight.dnom nine.dnom];
+@figures_sups = [zerosuperior onesuperior twosuperior threesuperior foursuperior fivesuperior sixsuperior sevensuperior eightsuperior ninesuperior];
+@figures_subs = [zero.subs one.subs two.subs three.subs four.subs five.subs six.subs seven.subs eight.subs nine.subs];
+
+@top_marks = [gravecomb acutecomb circumflexcomb tildecomb macroncomb brevecomb dotaccentcomb dieresiscomb ringcomb hungarumlautcomb caroncomb uni0312];
+@bot_marks = [cedillacomb commaaccentcomb ogonekcomb];
+
+feature aalt {
+    feature locl;
+    feature case;
+    feature numr;
+    feature dnom;
+    feature sups;
+    feature subs;
+    feature sinf;
+} aalt;
+
+feature ccmp {
+    lookup ccmp_softdotted {
+        sub [i j]' @top_marks by [dotlessi uni0237];
+        sub [i j]' @bot_marks @top_marks by [dotlessi uni0237];
+    } ccmp_softdotted;
+    lookup ccmp_caron_alt {
+        sub [d L l t] caroncomb' by caroncomb.alt;
+    } ccmp_caron_alt;
+} ccmp;
+
+feature locl {
+    script latn;
+    language AZE;
+    lookup locl_trk {
+        sub i by idotaccent;
+    } locl_trk;
+    language CRT;
+    lookup locl_trk;
+    language KAZ;
+    lookup locl_trk;
+    language TAT;
+    lookup locl_trk;
+    language TRK;
+    lookup locl_trk;
+
+    language ROM;
+    lookup locl_rom {
+        sub [Scedilla scedilla uni0162 uni0163] by [uni0218 uni0219 uni021A uni021B];
+    } locl_rom;
+    language MOL;
+    lookup locl_rom;
+
+    language CAT;
+    lookup locl_cat {
+        sub l periodcentered' l by periodcentered.loclCAT;
+        sub L periodcentered' L by periodcentered.loclCAT.case;
+    } locl_cat;
+} locl;
+
+feature numr {
+    sub @figures by @figures_numr;
+} numr;
+
+feature dnom {
+    sub @figures by @figures_dnom;
+} dnom;
+
+feature frac {
+    lookup frac_slash {
+        sub @figures slash' @figures by fraction;
+    } frac_slash;
+    lookup frac_numr {
+        rsub @figures' [fraction @figures_numr] by @figures_numr;
+    } frac_numr;
+    lookup frac_dnom {
+        sub [fraction @figures_dnom] @figures' by @figures_dnom;
+    } frac_dnom;
+} frac;
+
+feature sups {
+    sub @figures by @figures_sups;
+} sups;
+
+feature subs {
+    sub @figures by @figures_subs;
+} subs;
+
+feature sinf {
+    sub @figures by @figures_subs;
+} sinf;
+
+feature ordn {
+    sub @figures [A a]' by ordfeminine;
+    sub @figures [O o]' by ordmasculine;
+} ordn;
+
+feature case {
+    sub periodcentered.loclCAT by periodcentered.loclCAT.case;
+} case;
+
+feature liga {
+    sub f f i by f_f_i;
+    sub f f l by f_f_l;
+    sub f f by f_f;
+    sub f i by fi;
+    sub f l by fl;
+    sub f j by f_j;
+} liga;

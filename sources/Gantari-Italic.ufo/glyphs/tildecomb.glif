@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="tildecomb" format="2">
+	<unicode hex="0303"/>
+	<outline>
+		<contour>
+			<point x="89" y="560" type="curve" smooth="yes"/>
+			<point x="142" y="560"/>
+			<point x="175" y="595"/>
+			<point x="186" y="683" type="curve"/>
+			<point x="135" y="683" type="line"/>
+			<point x="122" y="631"/>
+			<point x="109" y="615"/>
+			<point x="86" y="615" type="curve" smooth="yes"/>
+			<point x="50" y="615"/>
+			<point x="22" y="683"/>
+			<point x="-41" y="683" type="curve" smooth="yes"/>
+			<point x="-94" y="683"/>
+			<point x="-127" y="648"/>
+			<point x="-138" y="560" type="curve"/>
+			<point x="-87" y="560" type="line"/>
+			<point x="-74" y="612"/>
+			<point x="-61" y="628"/>
+			<point x="-38" y="628" type="curve" smooth="yes"/>
+			<point x="-2" y="628"/>
+			<point x="26" y="560"/>
+		</contour>
+	</outline>
+	<anchor name="_top" x="0" y="480"/>
+</glyph>

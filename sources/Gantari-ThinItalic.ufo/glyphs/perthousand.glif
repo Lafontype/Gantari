@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="perthousand" format="2">
+	<unicode hex="2030"/>
+	<advance width="1354"/>
+	<outline>
+		<contour>
+			<point x="226" y="268" type="curve" smooth="yes"/>
+			<point x="355" y="268"/>
+			<point x="411" y="403"/>
+			<point x="411" y="519" type="curve" smooth="yes"/>
+			<point x="411" y="608"/>
+			<point x="366" y="674"/>
+			<point x="286" y="674" type="curve" smooth="yes"/>
+			<point x="157" y="674"/>
+			<point x="101" y="539"/>
+			<point x="101" y="423" type="curve" smooth="yes"/>
+			<point x="101" y="334"/>
+			<point x="146" y="268"/>
+		</contour>
+		<contour>
+			<point x="226" y="296" type="curve" smooth="yes"/>
+			<point x="171" y="296"/>
+			<point x="135" y="341"/>
+			<point x="135" y="423" type="curve" smooth="yes"/>
+			<point x="135" y="530"/>
+			<point x="183" y="646"/>
+			<point x="286" y="646" type="curve" smooth="yes"/>
+			<point x="341" y="646"/>
+			<point x="377" y="601"/>
+			<point x="377" y="519" type="curve" smooth="yes"/>
+			<point x="377" y="412"/>
+			<point x="329" y="296"/>
+		</contour>
+		<contour>
+			<point x="283" y="0" type="line"/>
+			<point x="758" y="668" type="line"/>
+			<point x="724" y="668" type="line"/>
+			<point x="249" y="0" type="line"/>
+		</contour>
+		<contour>
+			<point x="721" y="-6" type="curve" smooth="yes"/>
+			<point x="850" y="-6"/>
+			<point x="906" y="129"/>
+			<point x="906" y="245" type="curve" smooth="yes"/>
+			<point x="906" y="334"/>
+			<point x="861" y="400"/>
+			<point x="781" y="400" type="curve" smooth="yes"/>
+			<point x="652" y="400"/>
+			<point x="596" y="265"/>
+			<point x="596" y="149" type="curve" smooth="yes"/>
+			<point x="596" y="60"/>
+			<point x="641" y="-6"/>
+		</contour>
+		<contour>
+			<point x="721" y="22" type="curve" smooth="yes"/>
+			<point x="666" y="22"/>
+			<point x="630" y="67"/>
+			<point x="630" y="149" type="curve" smooth="yes"/>
+			<point x="630" y="256"/>
+			<point x="678" y="372"/>
+			<point x="781" y="372" type="curve" smooth="yes"/>
+			<point x="836" y="372"/>
+			<point x="872" y="327"/>
+			<point x="872" y="245" type="curve" smooth="yes"/>
+			<point x="872" y="138"/>
+			<point x="824" y="22"/>
+		</contour>
+		<contour>
+			<point x="1101" y="-6" type="curve" smooth="yes"/>
+			<point x="1230" y="-6"/>
+			<point x="1286" y="129"/>
+			<point x="1286" y="245" type="curve" smooth="yes"/>
+			<point x="1286" y="334"/>
+			<point x="1241" y="400"/>
+			<point x="1161" y="400" type="curve" smooth="yes"/>
+			<point x="1032" y="400"/>
+			<point x="976" y="265"/>
+			<point x="976" y="149" type="curve" smooth="yes"/>
+			<point x="976" y="60"/>
+			<point x="1021" y="-6"/>
+		</contour>
+		<contour>
+			<point x="1101" y="22" type="curve" smooth="yes"/>
+			<point x="1046" y="22"/>
+			<point x="1010" y="67"/>
+			<point x="1010" y="149" type="curve" smooth="yes"/>
+			<point x="1010" y="256"/>
+			<point x="1058" y="372"/>
+			<point x="1161" y="372" type="curve" smooth="yes"/>
+			<point x="1216" y="372"/>
+			<point x="1252" y="327"/>
+			<point x="1252" y="245" type="curve" smooth="yes"/>
+			<point x="1252" y="138"/>
+			<point x="1204" y="22"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.fontlab.v5.background</key>
+			<dict>
+				<key>bitmap</key>
+				<dict>
+					<key>data</key>
+					<array>
+						<array>
+							<integer>0</integer>
+							<integer>0</integer>
+							<integer>0</integer>
+							<integer>255</integer>
+						</array>
+						<array>
+							<integer>0</integer>
+							<integer>0</integer>
+							<integer>0</integer>
+							<integer>255</integer>
+						</array>
+						<array>
+							<integer>0</integer>
+							<integer>0</integer>
+							<integer>0</integer>
+							<integer>255</integer>
+						</array>
+						<array>
+							<integer>0</integer>
+							<integer>0</integer>
+							<integer>0</integer>
+							<integer>255</integer>
+						</array>
+						<array>
+							<integer>3</integer>
+							<integer>128</integer>
+							<integer>0</integer>
+							<integer>255</integer>
+						</array>
+						<array>
+							<integer>6</integer>
+							<integer>192</integer>
+							<integer>0</integer>
+							<integer>255</integer>
+						</array>
+						<array>
+							<integer>6</integer>
+							<integer>192</integer>
+							<integer>0</integer>
+							<integer>255</integer>
+						</array>
+						<array>
+							<integer>6</integer>
+							<integer>192</integer>
+							<integer>0</integer>
+							<integer>255</integer>
+						</array>
+						<array>
+							<integer>6</integer>
+							<integer>193</integer>
+							<integer>0</integer>
+							<integer>255</integer>
+						</array>
+						<array>
+							<integer>6</integer>
+							<integer>198</integer>
+							<integer>0</integer>
+							<integer>255</integer>
+						</array>
+						<array>
+							<integer>3</integer>
+							<integer>184</integer>
+							<integer>0</integer>
+							<integer>255</integer>
+						</array>
+						<array>
+							<integer>0</integer>
+							<integer>224</integer>
+							<integer>0</integer>
+							<integer>255</integer>
+						</array>
+						<array>
+							<integer>3</integer>
+							<integer>115</integer>
+							<integer>128</integer>
+							<integer>255</integer>
+						</array>
+						<array>
+							<integer>4</integer>
+							<integer>222</integer>
+							<integer>192</integer>
+							<integer>255</integer>
+						</array>
+						<array>
+							<integer>0</integer>
+							<integer>222</integer>
+							<integer>192</integer>
+							<integer>255</integer>
+						</array>
+						<array>
+							<integer>0</integer>
+							<integer>222</integer>
+							<integer>192</integer>
+							<integer>255</integer>
+						</array>
+						<array>
+							<integer>0</integer>
+							<integer>222</integer>
+							<integer>192</integer>
+							<integer>255</integer>
+						</array>
+						<array>
+							<integer>0</integer>
+							<integer>222</integer>
+							<integer>192</integer>
+							<integer>255</integer>
+						</array>
+						<array>
+							<integer>0</integer>
+							<integer>115</integer>
+							<integer>128</integer>
+							<integer>255</integer>
+						</array>
+						<array>
+							<integer>0</integer>
+							<integer>0</integer>
+							<integer>0</integer>
+							<integer>255</integer>
+						</array>
+						<array>
+							<integer>0</integer>
+							<integer>0</integer>
+							<integer>0</integer>
+							<integer>255</integer>
+						</array>
+						<array>
+							<integer>0</integer>
+							<integer>0</integer>
+							<integer>0</integer>
+							<integer>255</integer>
+						</array>
+						<array>
+							<integer>0</integer>
+							<integer>0</integer>
+							<integer>0</integer>
+							<integer>255</integer>
+						</array>
+						<array>
+							<integer>0</integer>
+							<integer>0</integer>
+							<integer>0</integer>
+							<integer>255</integer>
+						</array>
+					</array>
+				</dict>
+				<key>origin</key>
+				<array>
+					<integer>-166</integer>
+					<integer>-208</integer>
+				</array>
+				<key>size_pixels</key>
+				<array>
+					<integer>24</integer>
+					<integer>24</integer>
+				</array>
+				<key>size_units</key>
+				<array>
+					<integer>833</integer>
+					<integer>791</integer>
+				</array>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

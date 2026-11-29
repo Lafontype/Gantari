@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="lira" format="2">
+	<unicode hex="20A4"/>
+	<advance width="554"/>
+	<outline>
+		<contour>
+			<point x="486" y="0" type="line"/>
+			<point x="513" y="154" type="line"/>
+			<point x="213" y="154" type="line"/>
+			<point x="265" y="196"/>
+			<point x="274" y="239"/>
+			<point x="274" y="296" type="curve"/>
+			<point x="274" y="349"/>
+			<point x="265" y="397"/>
+			<point x="265" y="437" type="curve"/>
+			<point x="265" y="491"/>
+			<point x="293" y="524"/>
+			<point x="351" y="524" type="curve"/>
+			<point x="400" y="524"/>
+			<point x="442" y="512"/>
+			<point x="514" y="472" type="curve"/>
+			<point x="589" y="582" type="line"/>
+			<point x="522" y="650"/>
+			<point x="446" y="678"/>
+			<point x="358" y="678" type="curve"/>
+			<point x="204" y="678"/>
+			<point x="73" y="599"/>
+			<point x="73" y="455" type="curve"/>
+			<point x="73" y="405"/>
+			<point x="102" y="349"/>
+			<point x="102" y="273" type="curve"/>
+			<point x="102" y="203"/>
+			<point x="79" y="163"/>
+			<point x="7" y="132" type="curve"/>
+			<point x="-16" y="0" type="line"/>
+		</contour>
+		<contour>
+			<point x="1" y="214" type="line"/>
+			<point x="391" y="214" type="line"/>
+			<point x="406" y="298" type="line"/>
+			<point x="16" y="298" type="line"/>
+		</contour>
+		<contour>
+			<point x="26" y="356" type="line"/>
+			<point x="416" y="356" type="line"/>
+			<point x="431" y="440" type="line"/>
+			<point x="41" y="440" type="line"/>
+		</contour>
+	</outline>
+</glyph>

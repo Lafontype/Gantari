@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="seven.subs" format="2">
+	<advance width="350"/>
+	<outline>
+		<contour>
+			<point x="133" y="-134" type="line"/>
+			<point x="305" y="232" type="line"/>
+			<point x="305" y="260" type="line"/>
+			<point x="46" y="260" type="line"/>
+			<point x="46" y="232" type="line"/>
+			<point x="280" y="232" type="line"/>
+			<point x="106" y="-134" type="line"/>
+		</contour>
+	</outline>
+</glyph>

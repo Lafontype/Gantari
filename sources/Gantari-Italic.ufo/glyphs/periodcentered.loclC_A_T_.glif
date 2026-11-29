@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="periodcentered.loclCAT" format="2">
+	<advance width="114"/>
+	<outline>
+		<contour>
+			<point x="69" y="294" type="curve" smooth="yes"/>
+			<point x="98" y="294"/>
+			<point x="117" y="312"/>
+			<point x="117" y="339" type="curve" smooth="yes"/>
+			<point x="117" y="360"/>
+			<point x="104" y="374"/>
+			<point x="79" y="374" type="curve" smooth="yes"/>
+			<point x="50" y="374"/>
+			<point x="31" y="356"/>
+			<point x="31" y="329" type="curve" smooth="yes"/>
+			<point x="31" y="308"/>
+			<point x="45" y="294"/>
+		</contour>
+	</outline>
+</glyph>

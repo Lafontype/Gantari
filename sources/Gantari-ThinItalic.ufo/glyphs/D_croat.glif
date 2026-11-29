@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Dcroat" format="2">
+	<unicode hex="0110"/>
+	<advance width="710"/>
+	<outline>
+		<contour>
+			<point x="665" y="396" type="curve" smooth="yes"/>
+			<point x="665" y="578"/>
+			<point x="562" y="668"/>
+			<point x="375" y="668" type="curve" smooth="yes"/>
+			<point x="171" y="668" type="line"/>
+			<point x="117" y="359" type="line"/>
+			<point x="31" y="359" type="line"/>
+			<point x="26" y="329" type="line"/>
+			<point x="111" y="329" type="line"/>
+			<point x="54" y="0" type="line"/>
+			<point x="277" y="0" type="line" smooth="yes"/>
+			<point x="524" y="0"/>
+			<point x="665" y="140"/>
+		</contour>
+		<contour>
+			<point x="631" y="396" type="curve" smooth="yes"/>
+			<point x="631" y="154"/>
+			<point x="505" y="30"/>
+			<point x="268" y="30" type="curve" smooth="yes"/>
+			<point x="91" y="30" type="line"/>
+			<point x="143" y="329" type="line"/>
+			<point x="368" y="329" type="line"/>
+			<point x="373" y="359" type="line"/>
+			<point x="149" y="359" type="line"/>
+			<point x="198" y="638" type="line"/>
+			<point x="365" y="638" type="line" smooth="yes"/>
+			<point x="540" y="638"/>
+			<point x="631" y="571"/>
+		</contour>
+	</outline>
+</glyph>

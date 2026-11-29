@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Omacron" format="2">
+	<unicode hex="014C"/>
+	<advance width="780"/>
+	<outline>
+		<contour>
+			<point x="390" y="-10" type="curve" smooth="yes"/>
+			<point x="594" y="-10"/>
+			<point x="714" y="134"/>
+			<point x="714" y="334" type="curve" smooth="yes"/>
+			<point x="714" y="534"/>
+			<point x="594" y="678"/>
+			<point x="390" y="678" type="curve" smooth="yes"/>
+			<point x="186" y="678"/>
+			<point x="66" y="534"/>
+			<point x="66" y="334" type="curve" smooth="yes"/>
+			<point x="66" y="134"/>
+			<point x="186" y="-10"/>
+		</contour>
+		<contour>
+			<point x="390" y="20" type="curve" smooth="yes"/>
+			<point x="208" y="20"/>
+			<point x="100" y="147"/>
+			<point x="100" y="334" type="curve" smooth="yes"/>
+			<point x="100" y="521"/>
+			<point x="208" y="648"/>
+			<point x="390" y="648" type="curve" smooth="yes"/>
+			<point x="572" y="648"/>
+			<point x="680" y="521"/>
+			<point x="680" y="334" type="curve" smooth="yes"/>
+			<point x="680" y="147"/>
+			<point x="572" y="20"/>
+		</contour>
+		<contour>
+			<point x="504" y="803" type="line"/>
+			<point x="504" y="831" type="line"/>
+			<point x="276" y="831" type="line"/>
+			<point x="276" y="803" type="line"/>
+		</contour>
+	</outline>
+</glyph>

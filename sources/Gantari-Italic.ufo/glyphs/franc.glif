@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="franc" format="2">
+	<unicode hex="20A3"/>
+	<advance width="583"/>
+	<outline>
+		<contour>
+			<point x="126" y="0" type="line"/>
+			<point x="180" y="308" type="line"/>
+			<point x="520" y="308" type="line"/>
+			<point x="533" y="380" type="line"/>
+			<point x="193" y="380" type="line"/>
+			<point x="230" y="594" type="line"/>
+			<point x="600" y="594" type="line"/>
+			<point x="613" y="668" type="line"/>
+			<point x="157" y="668" type="line"/>
+			<point x="40" y="0" type="line"/>
+		</contour>
+		<contour>
+			<point x="6" y="125" type="line"/>
+			<point x="366" y="125" type="line"/>
+			<point x="376" y="183" type="line"/>
+			<point x="16" y="183" type="line"/>
+		</contour>
+	</outline>
+</glyph>

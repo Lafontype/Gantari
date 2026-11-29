@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Zacute" format="2">
+	<unicode hex="0179"/>
+	<advance width="548"/>
+	<outline>
+		<contour>
+			<point x="498" y="0" type="line"/>
+			<point x="498" y="30" type="line"/>
+			<point x="75" y="30" type="line"/>
+			<point x="75" y="13" type="line"/>
+			<point x="488" y="638" type="line"/>
+			<point x="488" y="668" type="line"/>
+			<point x="60" y="668" type="line"/>
+			<point x="60" y="638" type="line"/>
+			<point x="463" y="638" type="line"/>
+			<point x="463" y="655" type="line"/>
+			<point x="50" y="30" type="line"/>
+			<point x="50" y="0" type="line"/>
+		</contour>
+		<contour>
+			<point x="286" y="746" type="line"/>
+			<point x="379" y="888" type="line"/>
+			<point x="343" y="888" type="line"/>
+			<point x="262" y="746" type="line"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="zerosuperior" format="2">
+	<unicode hex="2070"/>
+	<advance width="410"/>
+	<outline>
+		<contour>
+			<point x="240" y="402" type="curve"/>
+			<point x="389" y="402"/>
+			<point x="453" y="528"/>
+			<point x="453" y="653" type="curve"/>
+			<point x="453" y="742"/>
+			<point x="402" y="808"/>
+			<point x="299" y="808" type="curve"/>
+			<point x="150" y="808"/>
+			<point x="85" y="682"/>
+			<point x="85" y="557" type="curve"/>
+			<point x="85" y="468"/>
+			<point x="136" y="402"/>
+		</contour>
+		<contour>
+			<point x="252" y="509" type="curve"/>
+			<point x="229" y="509"/>
+			<point x="213" y="524"/>
+			<point x="213" y="555" type="curve"/>
+			<point x="213" y="597"/>
+			<point x="223" y="701"/>
+			<point x="286" y="701" type="curve"/>
+			<point x="309" y="701"/>
+			<point x="325" y="686"/>
+			<point x="325" y="655" type="curve"/>
+			<point x="325" y="613"/>
+			<point x="315" y="509"/>
+		</contour>
+	</outline>
+</glyph>

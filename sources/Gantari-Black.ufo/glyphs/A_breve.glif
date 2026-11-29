@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Abreve" format="2">
+	<unicode hex="0102"/>
+	<advance width="712"/>
+	<outline>
+		<contour>
+			<point x="710" y="0" type="line"/>
+			<point x="461" y="668" type="line"/>
+			<point x="251" y="668" type="line"/>
+			<point x="2" y="0" type="line"/>
+			<point x="208" y="0" type="line"/>
+			<point x="239" y="97" type="line"/>
+			<point x="473" y="97" type="line"/>
+			<point x="504" y="0" type="line"/>
+		</contour>
+		<contour>
+			<point x="425" y="251" type="line"/>
+			<point x="287" y="251" type="line"/>
+			<point x="356" y="471" type="line"/>
+		</contour>
+		<contour>
+			<point x="356" y="716" type="curve" smooth="yes"/>
+			<point x="462" y="716"/>
+			<point x="520" y="771"/>
+			<point x="520" y="868" type="curve" smooth="yes"/>
+			<point x="520" y="888" type="line"/>
+			<point x="410" y="888" type="line"/>
+			<point x="410" y="868" type="line" smooth="yes"/>
+			<point x="410" y="840"/>
+			<point x="389" y="826"/>
+			<point x="356" y="826" type="curve" smooth="yes"/>
+			<point x="323" y="826"/>
+			<point x="302" y="840"/>
+			<point x="302" y="868" type="curve" smooth="yes"/>
+			<point x="302" y="888" type="line"/>
+			<point x="192" y="888" type="line"/>
+			<point x="192" y="868" type="line" smooth="yes"/>
+			<point x="192" y="771"/>
+			<point x="250" y="716"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Ebreve" format="2">
+	<unicode hex="0114"/>
+	<advance width="586"/>
+	<outline>
+		<contour>
+			<point x="524" y="0" type="line"/>
+			<point x="524" y="30" type="line"/>
+			<point x="128" y="30" type="line"/>
+			<point x="128" y="329" type="line"/>
+			<point x="494" y="329" type="line"/>
+			<point x="494" y="359" type="line"/>
+			<point x="128" y="359" type="line"/>
+			<point x="128" y="638" type="line"/>
+			<point x="524" y="638" type="line"/>
+			<point x="524" y="668" type="line"/>
+			<point x="96" y="668" type="line"/>
+			<point x="96" y="0" type="line"/>
+		</contour>
+		<contour>
+			<point x="310" y="736" type="curve"/>
+			<point x="390" y="736"/>
+			<point x="424" y="787"/>
+			<point x="424" y="850" type="curve" smooth="yes"/>
+			<point x="424" y="888" type="line"/>
+			<point x="398" y="888" type="line"/>
+			<point x="398" y="850" type="line" smooth="yes"/>
+			<point x="398" y="798"/>
+			<point x="368" y="762"/>
+			<point x="310" y="762" type="curve" smooth="yes"/>
+			<point x="252" y="762"/>
+			<point x="222" y="798"/>
+			<point x="222" y="850" type="curve" smooth="yes"/>
+			<point x="222" y="888" type="line"/>
+			<point x="196" y="888" type="line"/>
+			<point x="196" y="850" type="line"/>
+			<point x="196" y="787"/>
+			<point x="230" y="736"/>
+		</contour>
+	</outline>
+</glyph>
